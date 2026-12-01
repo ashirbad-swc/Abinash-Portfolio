@@ -1085,6 +1085,62 @@ header {
     color: var(--muted);
 }
 
+    /* AWARDS & RECOGNITION GALLERY */
+
+.award-gallery {
+    padding-top: 70px;
+    padding-bottom: 80px;
+}
+
+.award-gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.gallery-card {
+    padding: 20px;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(0, 212, 255, 0.2);
+    transition: 0.4s ease;
+}
+
+.gallery-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(0, 212, 255, 0.18);
+}
+
+.gallery-card img {
+    width: 100%;
+    height: 350px;
+    object-fit: contain;
+    background: #fff;
+    border-radius: 12px;
+    display: block;
+}
+
+.gallery-card h3 {
+    color: #00d4ff;
+    margin-top: 18px;
+}
+
+.gallery-card p {
+    color: #bbb;
+    font-size: 14px;
+}
+
+@media (max-width: 650px) {
+    .award-gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-card img {
+        height: 300px;
+    }
+}
+
 
 /* =========================================
    RESEARCH
@@ -2234,6 +2290,48 @@ a:focus-visible {
         </p>
     </div>
 
+</section>
+
+    <!-- AWARDS IMAGE GALLERY -->
+<section class="section award-gallery" id="award-gallery">
+
+    <div class="section-title">
+        <p>PROFESSIONAL RECOGNITION</p>
+        <h2>Awards & Recognition Gallery</h2>
+        <p>Moments of achievement and professional appreciation</p>
+    </div>
+
+    <div class="award-gallery-grid">
+
+        <div class="gallery-card">
+            <img src="award1-antimicrobial-stewardship.webp"
+                 alt="Antimicrobial Stewardship Faculty Appreciation">
+            <h3>Antimicrobial Stewardship</h3>
+            <p>Faculty Appreciation | 15 March 2026</p>
+        </div>
+
+        <div class="gallery-card">
+            <img src="award2-cahocon-2026.jpeg"
+                 alt="CAHOCON 2026 Distinguished Speaker Award">
+            <h3>CAHOCON 2026</h3>
+            <p>Distinguished Speaker Recognition | 10 April 2026</p>
+        </div>
+
+        <div class="gallery-card">
+            <img src="award3-transforming-sci-rehabilitation.webp"
+                 alt="Transforming SCI Rehabilitation">
+            <h3>Transforming SCI Rehabilitation</h3>
+            <p>Faculty Recognition | 27 November 2026</p>
+        </div>
+
+        <div class="gallery-card">
+            <img src="award4-certificate-participation.webp"
+                 alt="Certificate of Participation">
+            <h3>Spine Health Conference</h3>
+            <p>Certificate of Participation | November 2026</p>
+        </div>
+
+    </div>
 </section>
 
 
